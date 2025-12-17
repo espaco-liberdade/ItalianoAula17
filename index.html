@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 17</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 17: Contando uma Boa História 🇮🇹<br>(Raccontare una Bella Storia)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 17. Você já aprendeu a falar de ações concluídas no passado com o <em>Passato Prossimo</em> e a descrever cenários e hábitos com o <em>Imperfetto</em>. Hoje, vamos juntar essas duas ferramentas para nos tornarmos verdadeiros contadores de histórias. O tema é <strong>Narrativas</strong>. O ponto crucial da aula será entender o <strong>contraste e o uso combinado</strong> desses dois tempos verbais. Saber quando usar um ou outro é o que distingue um falante intermediário de um iniciante. Ao final, você será capaz de contar uma história com fluidez, descrevendo o cenário e narrando os eventos principais. <em>Sei pronto/a a diventare un narratore?</em> (Você está pronto/a para se tornar um narrador?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Narrativas e Eventos</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>La storia</strong> <button class="audio-link" onclick="playAudio('La storia')">🔊</button></td>
+    <td>A história<br><span class="ipa">/la ˈstɔ.rja/</span><br><span class="pronuncia-guia">(La STÓ-ria)</span></td>
+    <td><strong>All'improvviso</strong> <button class="audio-link" onclick="playAudio('All\'improvviso')">🔊</button></td>
+    <td>De repente<br><span class="ipa">/al.lim.provˈvi.zo/</span><br><span class="pronuncia-guia">(Al-lim-prov-VÍ-zo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il racconto</strong> <button class="audio-link" onclick="playAudio('Il racconto')">🔊</button></td>
+    <td>O conto, o relato<br><span class="ipa">/il rakˈkon.to/</span><br><span class="pronuncia-guia">(Il rak-CÔN-to)</span></td>
+    <td><strong>A un certo punto</strong> <button class="audio-link" onclick="playAudio('A un certo punto')">🔊</button></td>
+    <td>Em um certo momento<br><span class="ipa">/a un ˈtʃɛr.to ˈpun.to/</span><br><span class="pronuncia-guia">(A un TCHÉR-to PÚN-to)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il personaggio</strong> <button class="audio-link" onclick="playAudio('Il personaggio')">🔊</button></td>
+    <td>O personagem<br><span class="ipa">/il per.soˈnad.dʒo/</span><br><span class="pronuncia-guia">(Il per-so-NÁ-djo)</span></td>
+    <td><strong>Poi / Dopo</strong> <button class="audio-link" onclick="playAudio('Poi. Dopo')">🔊</button></td>
+    <td>Depois, Então<br><span class="ipa">/ˈpɔi/, /ˈdɔ.po/</span><br><span class="pronuncia-guia">(Pói / DÔ-po)</span></td>
+  </tr>
+    <tr>
+    <td><strong>L'inizio</strong> <button class="audio-link" onclick="playAudio('L\'inizio')">🔊</button></td>
+    <td>O início<br><span class="ipa">/liˈnit.tsjo/</span><br><span class="pronuncia-guia">(Li-NÍ-tsio)</span></td>
+    <td><strong>Infatti</strong> <button class="audio-link" onclick="playAudio('Infatti')">🔊</button></td>
+    <td>De fato<br><span class="ipa">/inˈfat.ti/</span><br><span class="pronuncia-guia">(In-FÁT-ti)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La fine</strong> <button class="audio-link" onclick="playAudio('La fine')">🔊</button></td>
+    <td>O fim<br><span class="ipa">/la ˈfi.ne/</span><br><span class="pronuncia-guia">(La FÍ-ne)</span></td>
+    <td><strong>Succedere</strong> <button class="audio-link" onclick="playAudio('Succedere')">🔊</button></td>
+    <td>Acontecer<br><span class="ipa">/sutˈtʃɛ.de.re/</span><br><span class="pronuncia-guia">(Su-TCHÊ-de-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>C'era una volta</strong> <button class="audio-link" onclick="playAudio('C\'era una volta')">🔊</button></td>
+    <td>Era uma vez<br><span class="ipa">/ˈtʃɛ.ra ˈu.na ˈvɔl.ta/</span><br><span class="pronuncia-guia">(TCHÊ-ra Ú-na VÓL-ta)</span></td>
+    <td><strong>Ricordare</strong> <button class="audio-link" onclick="playAudio('Ricordare')">🔊</button></td>
+    <td>Lembrar<br><span class="ipa">/ri.korˈda.re/</span><br><span class="pronuncia-guia">(Ri-cor-DÁ-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Mentre</strong> <button class="audio-link" onclick="playAudio('Mentre')">🔊</button></td>
+    <td>Enquanto<br><span class="ipa">/ˈmen.tre/</span><br><span class="pronuncia-guia">(MÊN-tre)</span></td>
+    <td><strong>Descrivere</strong> <button class="audio-link" onclick="playAudio('Descrivere')">🔊</button></td>
+    <td>Descrever<br><span class="ipa">/deˈskri.ve.re/</span><br><span class="pronuncia-guia">(Des-CRÍ-ve-re)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Quando</strong> <button class="audio-link" onclick="playAudio('Quando')">🔊</button></td>
+    <td>Quando<br><span class="ipa">/ˈkwan.do/</span><br><span class="pronuncia-guia">(QUÁN-do)</span></td>
+    <td><strong>La paura</strong> <button class="audio-link" onclick="playAudio('La paura')">🔊</button></td>
+    <td>O medo<br><span class="ipa">/la paˈu.ra/</span><br><span class="pronuncia-guia">(La pa-Ú-ra)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Finalmente</strong> <button class="audio-link" onclick="playAudio('Finalmente')">🔊</button></td>
+    <td>Finalmente<br><span class="ipa">/fi.nalˈmen.te/</span><br><span class="pronuncia-guia">(Fi-nal-MÊN-te)</span></td>
+    <td><strong>La sorpresa</strong> <button class="audio-link" onclick="playAudio('La sorpresa')">🔊</button></td>
+    <td>A surpresa<br><span class="ipa">/la sorˈpre.za/</span><br><span class="pronuncia-guia">(La sor-PRÊ-za)</span></td>
+  </tr>
+    <tr>
+    <td><strong>L'avventura</strong> <button class="audio-link" onclick="playAudio('L\'avventura')">🔊</button></td>
+    <td>A aventura<br><span class="ipa">/lav.venˈtu.ra/</span><br><span class="pronuncia-guia">(Lav-ven-TÚ-ra)</span></td>
+    <td><strong>Sembrare</strong> <button class="audio-link" onclick="playAudio('Sembrare')">🔊</button></td>
+    <td>Parecer<br><span class="ipa">/semˈbra.re/</span><br><span class="pronuncia-guia">(Sem-BRÁ-re)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Passato Prossimo vs Imperfetto: A Chave da Narrativa</h4>
+  <p>Entender a diferença entre esses dois tempos é crucial para contar uma história. Imagine que você está pintando um quadro: o <strong>Imperfetto</strong> é o fundo, o cenário, as cores e a atmosfera. O <strong>Passato Prossimo</strong> são as figuras principais, as ações que acontecem nesse cenário.</p>
+  
+  <h4>A Função de Cada Tempo na História</h4>
+   <table>
+    <tr><th>Tempo Verbal</th><th>Função na Narrativa</th><th>Responde à pergunta...</th></tr>
+    <tr>
+        <td><strong>IMPERFETTO</strong></td>
+        <td>
+            <ul>
+                <li><strong>Descrever o cenário:</strong> tempo, lugares, pessoas.</li>
+                <li>Falar de <strong>ações habituais</strong> ou repetidas no passado.</li>
+                <li>Descrever uma <strong>ação em andamento</strong> (background).</li>
+            </ul>
+        </td>
+        <td>"Como era a situação?"</td>
+    </tr>
+    <tr>
+        <td><strong>PASSATO PROSSIMO</strong></td>
+         <td>
+            <ul>
+                <li>Narrar <strong>ações principais</strong>, únicas e concluídas.</li>
+                <li>Listar uma sequência de eventos.</li>
+                <li>Descrever a <strong>ação que interrompe</strong> a ação em andamento.</li>
+            </ul>
+        </td>
+        <td>"O que aconteceu?"</td>
+    </tr>
+  </table>
+
+  <h4>A Combinação Mágica: `Mentre` (Imperfetto) + (Passato Prossimo)</h4>
+  <p>A forma mais clássica de combinar os dois tempos é usando a palavra <strong>mentre</strong> (enquanto). A ação longa e contínua usa o Imperfetto, e a ação pontual que a interrompe usa o Passato Prossimo.</p>
+  <table>
+      <tr><th>Exemplo + Áudio</th><th>Análise da Estrutura</th></tr>
+      <tr>
+          <td><strong>Mentre mangiavo</strong>, <strong>ha telefonato</strong> Marco. <button class="audio-link" onclick="playAudio('Mentre mangiavo, ha telefonato Marco.')">🔊</button></td>
+          <td>Ação em andamento (cenário): Eu <strong>estava comendo</strong> (<em>mangiavo</em> - Imperfetto).<br>Ação que interrompe (evento): Marco <strong>telefonou</strong> (<em>ha telefonato</em> - Passato Prossimo).</td>
+      </tr>
+      <tr>
+          <td><strong>Mentre camminavamo</strong>, <strong>abbiamo visto</strong> un incidente. <button class="audio-link" onclick="playAudio('Mentre camminavamo, abbiamo visto un incidente.')">🔊</button></td>
+          <td>Ação em andamento (cenário): Nós <strong>estávamos caminhando</strong> (<em>camminavamo</em> - Imperfetto).<br>Ação que interrompe (evento): Nós <strong>vimos</strong> um acidente (<em>abbiamo visto</em> - Passato Prossimo).</td>
+      </tr>
+  </table>
+  <h4>Exemplo de uma Pequena Narrativa</h4>
+  <p>Ieri <strong>era</strong> una bella giornata (<em>descrição - Imperfetto</em>). <strong>Faceva</strong> caldo e il cielo <strong>era</strong> blu (<em>descrição - Imperfetto</em>). <strong>Ho deciso</strong> di fare una passeggiata (<em>ação principal - Passato Prossimo</em>). Mentre <strong>passeggiavo</strong> (<em>ação em andamento - Imperfetto</em>), <strong>ho incontrato</strong> un vecchio amico (<em>ação que interrompe - Passato Prossimo</em>).</p>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Ieri sera sono andato al cinema. <button class="audio-link" onclick="playAudio('Ieri sera sono andato al cinema.')">🔊</button></td><td><span class="ipa">/ˈjɛ.ri ˈse.ra ˈso.no anˈda.to al ˈtʃi.ne.ma/</span><br><span class="pronuncia-guia">(IÉ-ri SÊ-ra SÔ-no an-DÁ-to al TCHÍ-ne-ma)</span></td><td>Ontem à noite eu fui ao cinema.</td></tr>
+    <tr><td>2. Il film era molto interessante, ma c'erano poche persone in sala. <button class="audio-link" onclick="playAudio('Il film era molto interessante, ma c\'erano poche persone in sala.')">🔊</button></td><td><span class="ipa">/il ˈfilm ˈɛ.ra ˈmol.to in.te.resˈsan.te ma ˈtʃɛ.ra.no ˈpɔ.ke perˈso.ne in ˈsa.la/</span><br><span class="pronuncia-guia">(Il film É-ra MÓL-to in-te-res-SÁN-te, ma TCHÊ-ra-no PÓ-ke per-SÔ-ne in SÁ-la)</span></td><td>O filme era muito interessante, mas havia poucas pessoas na sala.</td></tr>
+    <tr><td>3. Mentre tornavo a casa, ha cominciato a piovere. <button class="audio-link" onclick="playAudio('Mentre tornavo a casa, ha cominciato a piovere.')">🔊</button></td><td><span class="ipa">/ˈmen.tre torˈna.vo a ˈka.za a ko.minˈtʃa.to a ˈpjɔ.ve.re/</span><br><span class="pronuncia-guia">(MÊN-tre tor-NÁ-vo a KÁ-za, a co-min-TCHÁ-to a PIÓ-ve-re)</span></td><td>Enquanto eu voltava para casa, começou a chover.</td></tr>
+    <tr><td>4. Non avevo l'ombrello, quindi sono arrivato a casa tutto bagnato. <button class="audio-link" onclick="playAudio('Non avevo l\'ombrello, quindi sono arrivato a casa tutto bagnato.')">🔊</button></td><td><span class="ipa">/non aˈve.vo lomˈbrɛl.lo ˈkwin.di ˈso.no ar.riˈva.to a ˈka.za ˈtut.to baɲˈɲa.to/</span><br><span class="pronuncia-guia">(Non a-VÊ-vo lom-BRÉL-lo, QUÍN-di SÔ-no ar-ri-VÁ-to a KÁ-za TÚT-to ba-NHÁ-to)</span></td><td>Eu não tinha o guarda-chuva, então cheguei em casa todo molhado.</td></tr>
+    <tr><td>5. Da bambino, passavo tutte le estati al mare. <button class="audio-link" onclick="playAudio('Da bambino, passavo tutte le estati al mare.')">🔊</button></td><td><span class="ipa">/da bamˈbi.no pasˈsa.vo ˈtut.te le eˈsta.ti al ˈma.re/</span><br><span class="pronuncia-guia">(Da bam-BÍ-no, pas-SÁ-vo TÚT-te le es-TÁ-ti al MÁ-re)</span></td><td>Quando criança, eu passava todos os verões no mar.</td></tr>
+    <tr><td>6. Un giorno, mentre nuotavo, ho visto un delfino! <button class="audio-link" onclick="playAudio('Un giorno, mentre nuotavo, ho visto un delfino!')">🔊</button></td><td><span class="ipa">/un ˈdʒor.no ˈmen.tre nwoˈta.vo ɔ ˈvi.sto un delˈfi.no/</span><br><span class="pronuncia-guia">(Un DJÓR-no, MÊN-tre nuo-TÁ-vo, ó VÍS-to un del-FÍ-no!)</span></td><td>Um dia, enquanto eu nadava, vi um golfinho!</td></tr>
+    <tr><td>7. All'inizio avevo paura, ma poi ho capito che era amichevole. <button class="audio-link" onclick="playAudio('All\'inizio avevo paura, ma poi ho capito che era amichevole.')">🔊</button></td><td><span class="ipa">/al.liˈnit.tsjo aˈve.vo paˈu.ra ma ˈpɔi ɔ kaˈpi.to ke ˈɛ.ra a.miˈke.vo.le/</span><br><span class="pronuncia-guia">(Al-li-NÍ-tsio a-VÊ-vo pa-Ú-ra, ma pói ó ca-PÍ-to ke É-ra a-mi-KÊ-vo-le)</span></td><td>No início eu tinha medo, mas depois entendi que ele era amigável.</td></tr>
+    <tr><td>8. Cosa è successo? Sembravi preoccupata. <button class="audio-link" onclick="playAudio('Cosa è successo? Sembravi preoccupata.')">🔊</button></td><td><span class="ipa">/ˈkɔ.za ɛ sutˈtʃɛs.so semˈbra.vi pre.ok.kuˈpa.ta/</span><br><span class="pronuncia-guia">(CÓ-za é su-TCHÊS-so? Sem-BRÁ-vi pre-ok-ku-PÁ-ta)</span></td><td>O que aconteceu? Você parecia preocupada.</td></tr>
+    <tr><td>9. Ho perso il portafoglio mentre facevo la spesa. <button class="audio-link" onclick="playAudio('Ho perso il portafoglio mentre facevo la spesa.')">🔊</button></td><td><span class="ipa">/ɔ ˈpɛr.so il por.taˈfɔʎ.ʎo ˈmen.tre faˈtʃe.vo la ˈspe.za/</span><br><span class="pronuncia-guia">(Ó PÉR-so il por-ta-FÓ-lho MÊN-tre fa-TCHÊ-vo la SPÊ-za)</span></td><td>Eu perdi a carteira enquanto fazia as compras.</td></tr>
+    <tr><td>10. Ma alla fine l'ho ritrovato alla cassa. <button class="audio-link" onclick="playAudio('Ma alla fine l\'ho ritrovato alla cassa.')">🔊</button></td><td><span class="ipa">/ma ˈal.la ˈfi.ne lɔ ri.troˈva.to ˈal.la ˈkas.sa/</span><br><span class="pronuncia-guia">(Ma ÁL-la FÍ-ne ló ri-tro-VÁ-to ÁL-la CÁS-sa)</span></td><td>Mas no final eu a encontrei no caixa.</td></tr>
+    <tr><td>11. Ieri non sono uscito perché non mi sentivo bene. <button class="audio-link" onclick="playAudio('Ieri non sono uscito perché non mi sentivo bene.')">🔊</button></td><td><span class="ipa">/ˈjɛ.ri non ˈso.no uʃˈʃi.to perˈke non mi senˈti.vo ˈbɛ.ne/</span><br><span class="pronuncia-guia">(IÉ-ri non SÔ-no u-SHÍ-to per-KÉ non mi sen-TÍ-vo BÉ-ne)</span></td><td>Ontem não saí porque não me sentia bem.</td></tr>
+    <tr><td>12. Avevo mal di testa e un po' di febbre. <button class="audio-link" onclick="playAudio('Avevo mal di testa e un po\' di febbre.')">🔊</button></td><td><span class="ipa">/aˈve.vo mal di ˈtɛ.sta e um pɔ di ˈfɛb.bre/</span><br><span class="pronuncia-guia">(A-VÊ-vo mal di TÉS-ta e um pó di FÉB-bre)</span></td><td>Eu estava com dor de cabeça e um pouco de febre.</td></tr>
+    <tr><td>13. La settimana scorsa abbiamo visitato un museo. <button class="audio-link" onclick="playAudio('La settimana scorsa abbiamo visitato un museo.')">🔊</button></td><td><span class="ipa">/la set.tiˈma.na ˈskor.sa abˈbja.mo vi.ziˈta.to um muˈzɛ.o/</span><br><span class="pronuncia-guia">(La set-ti-MÁ-na SCÓR-sa ab-BIÁ-mo vi-zi-TÁ-to um mu-ZÉ-o)</span></td><td>Na semana passada nós visitamos um museu.</td></tr>
+    <tr><td>14. C'erano molti quadri famosi e non lo sapevamo. <button class="audio-link" onclick="playAudio('C\'erano molti quadri famosi e non lo sapevamo.')">🔊</button></td><td><span class="ipa">/ˈtʃɛ.ra.no ˈmol.ti ˈkwa.dri faˈmo.zi e non lo sa.peˈva.mo/</span><br><span class="pronuncia-guia">(TCHÊ-ra-no MÓL-ti QUÁ-dri fa-MÔ-zi e non lo sa-pe-VÁ-mo)</span></td><td>Havia muitos quadros famosos e nós não sabíamos.</td></tr>
+    <tr><td>15. È stata una bella sorpresa. <button class="audio-link" onclick="playAudio('È stata una bella sorpresa.')">🔊</button></td><td><span class="ipa">/ɛ ˈsta.ta ˈu.na ˈbɛl.la sorˈpre.za/</span><br><span class="pronuncia-guia">(É STÁ-ta Ú-na BÉL-la sor-PRÊ-za)</span></td><td>Foi uma bela surpresa.</td></tr>
+    <tr><td>16. Ti ricordi di quella volta che siamo andati in montagna? <button class="audio-link" onclick="playAudio('Ti ricordi di quella volta che siamo andati in montagna?')">🔊</button></td><td><span class="ipa">/ti riˈkɔr.di di ˈkwel.la ˈvɔl.ta ke ˈsja.mo anˈda.ti in monˈtaɲ.ɲa/</span><br><span class="pronuncia-guia">(Ti ri-CÓR-di di QUÉL-la VÓL-ta ke SIÁ-mo an-DÁ-ti in mon-TÁ-nha?)</span></td><td>Você se lembra daquela vez que fomos para a montanha?</td></tr>
+    <tr><td>17. Certo! Faceva freddissimo, ma il paesaggio era magnifico. <button class="audio-link" onclick="playAudio('Certo! Faceva freddissimo, ma il paesaggio era magnifico.')">🔊</button></td><td><span class="ipa">/ˈtʃɛ.ra faˈtʃe.va fredˈdis.si.mo ma il pa.eˈzad.dʒo ˈɛ.ra maɲˈɲi.fi.ko/</span><br><span class="pronuncia-guia">(TCHÉR-to! Fa-TCHÊ-va fred-DÍS-si-mo, ma il pa-e-ZÁ-djo É-ra ma-ÑÍ-fi-co)</span></td><td>Claro! Fazia muito frio, mas a paisagem era magnífica.</td></tr>
+    <tr><td>18. Ieri ho telefonato a mia nonna. <button class="audio-link" onclick="playAudio('Ieri ho telefonato a mia nonna.')">🔊</button></td><td><span class="ipa">/ˈjɛ.ri ɔ te.le.foˈna.to a ˈmi.a ˈnɔn.na/</span><br><span class="pronuncia-guia">(IÉ-ri ó te-le-fo-NÁ-to a MÍ-a NÓN-na)</span></td><td>Ontem eu telefonei para minha avó.</td></tr>
+    <tr><td>19. Mentre parlavamo, è saltata la luce. <button class="audio-link" onclick="playAudio('Mentre parlavamo, è saltata la luce.')">🔊</button></td><td><span class="ipa">/ˈmen.tre par.laˈva.mo ɛ salˈta.ta la ˈlu.tʃe/</span><br><span class="pronuncia-guia">(MÊN-tre par-la-VÁ-mo, é sal-TÁ-ta la LÚ-tche)</span></td><td>Enquanto conversávamos, a luz acabou.</td></tr>
+    <tr><td>20. All'inizio non capivo cosa fosse successo. <button class="audio-link" onclick="playAudio('All\'inizio non capivo cosa fosse successo.')">🔊</button></td><td><span class="ipa">/al.liˈnit.tsjo non kaˈpi.vo ˈkɔ.za ˈfos.se sutˈtʃɛs.so/</span><br><span class="pronuncia-guia">(Al-li-NÍ-tsio non ca-PÍ-vo CÓ-za FÓS-se su-TCHÊS-so)</span></td><td>No início eu não entendia o que tinha acontecido.</td></tr>
+    <tr><td>21. Cosa leggevi quando è arrivato il postino? <button class="audio-link" onclick="playAudio('Cosa leggevi quando è arrivato il postino?')">🔊</button></td><td><span class="ipa">/ˈkɔ.za ledˈdʒe.vi ˈkwan.do ɛ ar.riˈva.to il poˈsti.no/</span><br><span class="pronuncia-guia">(CÓ-za le-DJÊ-vi QUÁN-do é ar-ri-VÁ-to il pos-TÍ-no?)</span></td><td>O que você estava lendo quando o carteiro chegou?</td></tr>
+    <tr><td>22. Leggevo il giornale. <button class="audio-link" onclick="playAudio('Leggevo il giornale.')">🔊</button></td><td><span class="ipa">/ledˈdʒe.vo il dʒorˈna.le/</span><br><span class="pronuncia-guia">(Le-DJÊ-vo il djor-NÁ-le)</span></td><td>Eu estava lendo o jornal.</td></tr>
+    <tr><td>23. Non sapevo che tu fossi qui. <button class="audio-link" onclick="playAudio('Non sapevo che tu fossi qui.')">🔊</button></td><td><span class="ipa">/non saˈpe.vo ke ˈtu ˈfos.si kwi/</span><br><span class="pronuncia-guia">(Non sa-PÊ-vo ke tu FÓS-si cuí)</span></td><td>Eu não sabia que você estava aqui.</td></tr>
+    <tr><td>24. Sono arrivato cinque minuti fa. <button class="audio-link" onclick="playAudio('Sono arrivato cinque minuti fa.')">🔊</button></td><td><span class="ipa">/ˈso.no ar.riˈva.to ˈtʃiŋ.kwe miˈnu.ti fa/</span><br><span class="pronuncia-guia">(SÔ-no ar-ri-VÁ-to TCHÍN-que mi-NÚ-ti fá)</span></td><td>Eu cheguei há cinco minutos.</td></tr>
+    <tr><td>25. La festa era noiosa, così siamo andati via presto. <button class="audio-link" onclick="playAudio('La festa era noiosa, così siamo andati via presto.')">🔊</button></td><td><span class="ipa">/la ˈfɛ.sta ˈɛ.ra noˈjo.za koˈsi ˈsja.mo anˈda.ti ˈvi.a ˈprɛ.sto/</span><br><span class="pronuncia-guia">(La FÉS-ta É-ra noi-Ô-za, co-ZÍ SIÁ-mo an-DÁ-ti VÍ-a PRÉS-to)</span></td><td>A festa estava entediante, então fomos embora cedo.</td></tr>
+    <tr><td>26. Da piccola, mia sorella aveva i capelli lunghi e biondi. <button class="audio-link" onclick="playAudio('Da piccola, mia sorella aveva i capelli lunghi e biondi.')">🔊</button></td><td><span class="ipa">/da ˈpik.ko.la ˈmi.a soˈɾɛl.la aˈve.va i kaˈpel.li ˈluŋ.ɡi e ˈbjon.di/</span><br><span class="pronuncia-guia">(Da PÍC-co-la, MÍ-a so-RÉL-la a-VÊ-va i ca-PÉL-li LÚN-gui e BIÔN-di)</span></td><td>Quando pequena, minha irmã tinha os cabelos longos e loiros.</td></tr>
+    <tr><td>27. Poi, un giorno, li ha tagliati cortissimi. <button class="audio-link" onclick="playAudio('Poi, un giorno, li ha tagliati cortissimi.')">🔊</button></td><td><span class="ipa">/ˈpɔi un ˈdʒor.no li a taʎˈʎa.ti korˈtis.si.mi/</span><br><span class="pronuncia-guia">(Pói, un DJÓR-no, li á ta-LHIÁ-ti cor-TÍS-si-mi)</span></td><td>Depois, um dia, ela os cortou bem curtos.</td></tr>
+    <tr><td>28. Che cosa volevi fare da grande? <button class="audio-link" onclick="playAudio('Che cosa volevi fare da grande?')">🔊</button></td><td><span class="ipa">/ke ˈkɔ.za voˈle.vi ˈfa.re da ˈɡran.de/</span><br><span class="pronuncia-guia">(Ke CÓ-za vo-LÊ-vi FÁ-re da GRÁN-de?)</span></td><td>O que você queria ser quando crescesse?</td></tr>
+    <tr><td>29. Volevo fare il pompiere. <button class="audio-link" onclick="playAudio('Volevo fare il pompiere.')">🔊</button></td><td><span class="ipa">/voˈle.vo ˈfa.re il pomˈpjɛ.re/</span><br><span class="pronuncia-guia">(Vo-LÊ-vo FÁ-re il pom-PIÉ-re)</span></td><td>Eu queria ser bombeiro.</td></tr>
+    <tr><td>30. Il professore parlava, ma nessuno ascoltava. <button class="audio-link" onclick="playAudio('Il professore parlava, ma nessuno ascoltava.')">🔊</button></td><td><span class="ipa">/il pro.fesˈso.re parˈla.va ma nesˈsu.no a.skolˈta.va/</span><br><span class="pronuncia-guia">(Il pro-fes-SÔ-re par-LÁ-va, ma nes-SÚ-no as-col-TÁ-va)</span></td><td>O professor falava, mas ninguém escutava.</td></tr>
+    <tr><td>31. All'improvviso, è entrato il preside. <button class="audio-link" onclick="playAudio('All\'improvviso, è entrato il preside.')">🔊</button></td><td><span class="ipa">/al.lim.provˈvi.zo ɛ enˈtra.to il ˈprɛ.zi.de/</span><br><span class="pronuncia-guia">(Al-lim-prov-VÍ-zo, é en-TRÁ-to il PRÉ-zi-de)</span></td><td>De repente, o diretor entrou.</td></tr>
+    <tr><td>32. Tutti i giorni prendevo l'autobus per andare a scuola. <button class="audio-link" onclick="playAudio('Tutti i giorni prendevo l\'autobus per andare a scuola.')">🔊</button></td><td><span class="ipa">/ˈtut.ti i ˈdʒor.ni prenˈde.vo ˈlau.to.bus per anˈda.re a ˈskwɔ.la/</span><br><span class="pronuncia-guia">(TÚT-ti i DJÓR-ni pren-DÊ-vo LÁU-to-bus per an-DÁ-re a SKUÔ-la)</span></td><td>Todos os dias eu pegava o ônibus para ir à escola.</td></tr>
+    <tr><td>33. Ma ieri ho preso un taxi. <button class="audio-link" onclick="playAudio('Ma ieri ho preso un taxi.')">🔊</button></td><td><span class="ipa">/ma ˈjɛ.ri ɔ ˈpre.zo un ˈtaksi/</span><br><span class="pronuncia-guia">(Ma IÉ-ri ó PRÊ-zo un TÁK-si)</span></td><td>Mas ontem eu peguei um táxi.</td></tr>
+    <tr><td>34. La città era diversa vent'anni fa. <button class="audio-link" onclick="playAudio('La città era diversa vent\'anni fa.')">🔊</button></td><td><span class="ipa">/la tʃitˈta ˈɛ.ra diˈvɛr.sa venˈtan.ni fa/</span><br><span class="pronuncia-guia">(La tchi-TÁ É-ra di-VÉR-sa ven-TÁN-ni fá)</span></td><td>A cidade era diferente vinte anos atrás.</td></tr>
+    <tr><td>35. Non c'erano tutti questi palazzi. <button class="audio-link" onclick="playAudio('Non c\'erano tutti questi palazzi.')">🔊</button></td><td><span class="ipa">/non ˈtʃɛ.ra.no ˈtut.ti ˈkwe.sti paˈlat.tsi/</span><br><span class="pronuncia-guia">(Non TCHÊ-ra-no TÚT-ti QUÊS-ti pa-LÁT-tsi)</span></td><td>Não havia todos estes prédios.</td></tr>
+    <tr><td>36. Mentre cucinavo, mi sono tagliato un dito. <button class="audio-link" onclick="playAudio('Mentre cucinavo, mi sono tagliato un dito.')">🔊</button></td><td><span class="ipa">/ˈmen.tre ku.tʃiˈna.vo mi ˈso.no taʎˈʎa.to un ˈdi.to/</span><br><span class="pronuncia-guia">(MÊN-tre cu-tchi-NÁ-vo, mi SÔ-no ta-LHIÁ-to un DÍ-to)</span></td><td>Enquanto eu cozinhava, cortei um dedo.</td></tr>
+    <tr><td>37. Faceva un male terribile! <button class="audio-link" onclick="playAudio('Faceva un male terribile!')">🔊</button></td><td><span class="ipa">/faˈtʃe.va um ˈma.le terˈri.bi.le/</span><br><span class="pronuncia-guia">(Fa-TCHÊ-va um MÁ-le ter-RÍ-bi-le!)</span></td><td>Doía terrivelmente!</td></tr>
+    <tr><td>38. Da dove venivi quando ti ho visto? <button class="audio-link" onclick="playAudio('Da dove venivi quando ti ho visto?')">🔊</button></td><td><span class="ipa">/da ˈdo.ve veˈni.vi ˈkwan.do ti ɔ ˈvi.sto/</span><br><span class="pronuncia-guia">(Da DÔ-ve ve-NÍ-vi QUÁN-do ti ó VÍS-to?)</span></td><td>De onde você estava vindo quando eu te vi?</td></tr>
+    <tr><td>39. Venivo dalla palestra. <button class="audio-link" onclick="playAudio('Venivo dalla palestra.')">🔊</button></td><td><span class="ipa">/veˈni.vo ˈdal.la paˈlɛ.stra/</span><br><span class="pronuncia-guia">(Ve-NÍ-vo DÁL-la pa-LÉS-tra)</span></td><td>Eu estava vindo da academia.</td></tr>
+    <tr><td>40. Pensavo che tu fossi in vacanza. <button class="audio-link" onclick="playAudio('Pensavo che tu fossi in vacanza.')">🔊</button></td><td><span class="ipa">/penˈsa.vo ke ˈtu ˈfos.si in vaˈkan.tsa/</span><br><span class="pronuncia-guia">(Pen-SÁ-vo ke tu FÓS-si in va-CÁN-tsa)</span></td><td>Eu pensava que você estivesse de férias.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: La Neve a Roma</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Qualche anno fa è successa una cosa molto rara a Roma. Una mattina di febbraio, mi sono svegliato e ho guardato fuori dalla finestra. C'era uno strano silenzio. Mentre mi chiedevo perché, ho capito: nevicava! Tutto era bianco. La città, che di solito era così rumorosa, sembrava magica e silenziosa. I bambini non sono andati a scuola e giocavano a palle di neve nelle piazze. Tutti erano felici e facevano fotografie. Io sono sceso in strada con i miei amici. Camminavamo per il centro e non credevamo ai nostri occhi: il Colosseo era coperto di neve! Sembrava un paesaggio da cartolina. È stato un giorno speciale, un ricordo che porterò sempre con me.
+</p>
+<p><strong>Pergunta:</strong> Qual foi o evento principal que interrompeu a rotina normal da cidade?</p>
+<ol type="A">
+  <li>Era una normale giornata di pioggia.</li>
+  <li>C'è stata una grande nevicata, un evento raro per Roma.</li>
+  <li>Tutti i negozi erano chiusi per una festa nazionale.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Escolha a forma verbal correta (Passato Prossimo ou Imperfetto).</h4>
+  <ol class="exercise-list">
+    <li>Mentre (io - guardare) ________ la TV, il mio amico (arrivare) ________.</li>
+    <li>Ieri (essere) ________ una bella giornata, così (io - decidere) ________ di uscire.</li>
+    <li>Da piccolo, (io - abitare) ________ in una casa con un grande giardino dove (giocare) ________ sempre.</li>
+    <li>Quando (lei - entrare) ________, tutti (parlare) ________ di lei.</li>
+    <li>Non (io - sentire) ________ il telefono perché (fare) ________ la doccia.</li>
+    <li>Che cosa (tu - fare) ________ quando (io - telefonare) ________?</li>
+    <li>(Loro - essere) ________ molto stanchi perché (lavorare) ________ tutto il giorno.</li>
+    <li>Il cielo (essere) ________ grigio e (piovere) ________, quando all'improvviso (uscire) ________ il sole.</li>
+    <li>(Noi - mangiare) ________ la pizza che (preparare) ________ nostra madre.</li>
+    <li>Non (io - volere) ________ uscire perché (avere) ________ molto da studiare.</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som do `R` Vibrante</h4>
+  <p>O `R` italiano é sempre vibrante, nunca "arranhado" como o "r" de "rato" em português do Brasil. É o mesmo som do "r" em "ca<strong>r</strong>o" ou "a<strong>r</strong>ame".</p>
+  <p>Quando o `R` é duplo (<strong>rr</strong>), a vibração deve ser mais longa e forte. É a diferença entre o som suave e o forte em espanhol.</p>
+  <ul>
+    <li><strong>R Semplice (Simples):</strong> Vibração curta.
+      <ul>
+        <li>Ex: ca<strong>r</strong>o, se<strong>r</strong>a, lavo<strong>r</strong>are, pa<strong>r</strong>ola</li>
+      </ul>
+    </li>
+    <li><strong>R Doppia (Duplo):</strong> Vibração mais longa e intensa.
+      <ul>
+        <li>Ex: ca<strong>rr</strong>o (carro/carroça), te<strong>rr</strong>a (terra), co<strong>rr</strong>ere (correr), a<strong>rr</strong>ivare (chegar)</li>
+      </ul>
+    </li>
+  </ul>
+   <p>Um bom exercício é tentar "ronronar" como um gato para treinar a vibração da língua. Praticar a diferença entre `caro` e `carro` é fundamental!</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>"C'era una volta..." - O Início de Tudo</h4>
+  <p>A expressão <strong>"C'era una volta..."</strong> (Era uma vez...) é a fórmula mágica que abre as portas para o mundo da fantasia na Itália, assim como em muitas outras culturas. Ela usa o verbo `essere` no Imperfetto (`c'era`) porque imediatamente estabelece um cenário no passado, um tempo indefinido e quase mítico. É a introdução perfeita para qualquer conto de fadas (<em>favola</em>) ou história contada para crianças. Todas as grandes histórias da tradição oral italiana, de Pinóquio às fábulas regionais, começam com essas três palavras. Usá-la corretamente mostra um entendimento profundo não apenas da gramática, mas também do imaginário cultural italiano.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O <strong>Imperfetto</strong> descreve o cenário, as ações contínuas, os hábitos e as descrições no passado ("Como era?").</li>
+  <li>O <strong>Passato Prossimo</strong> descreve as ações principais, os eventos concluídos que fazem a história avançar ("O que aconteceu?").</li>
+  <li>A combinação dos dois tempos é essencial para criar uma narrativa rica e fluida.</li>
+  <li>A estrutura <strong>Mentre + Imperfetto, Passato Prossimo</strong> é muito comum para descrever uma ação que foi interrompida.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Conte uma pequena história (real ou imaginária) em pelo menos 4 frases. Comece descrevendo o cenário com o Imperfetto e depois narre um evento principal que aconteceu usando o Passato Prossimo. Exemplo: <em>"Ieri era una giornata fredda e pioveva. Mentre leggevo un libro, ho sentito un rumore strano. Sono andato alla finestra e ho visto un gatto sull'albero."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (C'è stata una grande nevicata, un evento raro per Roma.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>guardavo, è arrivato</li>
+    <li>era, ho deciso</li>
+    <li>abitavo, giocavo</li>
+    <li>è entrata, parlavano</li>
+    <li>Non ho sentito, facevo</li>
+    <li>facevi, ho telefonato</li>
+    <li>erano, avevano lavorato / hanno lavorato</li>
+    <li>era, pioveva, è uscito</li>
+    <li>Abbiamo mangiato, aveva preparato / ha preparato</li>
+    <li>Non volevo, avevo</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
